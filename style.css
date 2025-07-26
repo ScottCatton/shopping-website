@@ -19,6 +19,7 @@
 }
 nav {
   background-color: #6f4e37;
+  /* min-width: 300px; */
 }
 .nav-item {
   border-right: 1px solid rgb(134, 134, 134);
@@ -80,5 +81,18 @@ h1 {
     /* Or use flexbox properties to force stacking if needed */
     flex: 0 0 100%;
     max-width: 100%;
+  }
+  nav {
+    background-color: #f3171b;
+  }
+}
+@media (min-width: 400px) and (max-width: 699.98px) {
+  nav {
+    background-color: pink;
+  }
+}
+@media (min-width: 700px) and (max-width: 999.98px) {
+  nav {
+    background-color: #784825;
   }
 }
