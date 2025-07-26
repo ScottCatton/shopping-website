@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Shopping Website</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr"
+      crossorigin="anonymous"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- Navbar code -->
+    <nav class="navbar navbar-expand-lg">
+      <div class="container-fluid">
+        <!-- <a class="navbar-brand" href="#">Navbar</a>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarSupportedContent"
+          aria-controls="navbarSupportedContent"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button> -->
+        <div class="collapse navbar-collapse" id="navbarSupportedContent">
+          <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+            <li class="nav-item">
+              <a class="nav-link active" aria-current="page" href="#">Home</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#">Categories</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#"> About Us </a>
+            </li>
+            <li class="nav-item" class="last-nav-item">
+              <a class="nav-link" href="">Contact Us</a>
+            </li>
+          </ul>
+          <form class="d-flex" role="search">
+            <input
+              class="form-control me-2"
+              type="search"
+              placeholder="Search"
+              aria-label="Search"
+            />
+            <button class="btn btn-outline-success" type="submit">
+              Search
+            </button>
+          </form>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Jumbotron code -->
+    <div class="my-0"></div>
+
+    <!-- Cards -->
+    <div class="container-fluid card-container">
+      <h1>Browse Available Roasts</h1>
+      <!-- Each row consists of 12 columns -->
+      <div class="row">
+        <!-- col-sm-3 means that the column will take up 3/12ths of the row when screen is larger than 576px (for sm specifically) -->
+        <div class="col-4">
+          <div class="card w-100">
+            <img src="images/coffee1.jpg" class="card-img-top" alt="..." />
+            <div class="card-body" class="custom-card">
+              <h5 class="card-title">Cultivate Whole Beans - 10$</h5>
+              <p class="card-text">
+                <hr>Some quick example text to build on the card title and make up
+                the bulk of the card’s content.
+              </p>
+              <a href="#" class="btn btn-primary">Add to Cart</a>
+            </div>
+          </div>
+        </div>
+        <div class="col-4">
+          <div class="card w-100">
+            <img src="images/coffee2.jpg" class="card-img-top" alt="..." />
+            <div class="card-body">
+              <h5 class="card-title">Boarding Pass Whole Beans - $15</h5>
+              <p class="card-text">
+                <hr>Some quick example text to build on the card title and make up
+                the bulk of the card’s content.
+              </p>
+              <a href="#" class="btn btn-primary">Add to Cart</a>
+            </div>
+          </div>
+        </div>
+        <div class="col-4">
+          <div class="card w-100">
+            <img src="images/coffee3.jpg" class="card-img-top" alt="..." />
+            <div class="card-body">
+              <h5 class="card-title">Buna Ground Coffee - $17</h5>
+              <p class="card-text">
+                <hr>Some quick example text to build on the card title and make up
+                the bulk of the card’s content.
+              </p>
+              <a href="#" class="btn btn-primary">Add to Cart</a>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="row">
+        <!-- col will split the row into equal columns -->
+        <div class="col-4">
+          <div class="card w-100" style="width: 18rem">
+            <img src="images/coffee4.jpg" class="card-img-top" alt="..." />
+            <div class="card-body">
+              <h5 class="card-title">Fiddle Heads Ground Coffee - $13</h5>
+              <p class="card-text">
+                <hr>Some quick example text to build on the card title and make up
+                the bulk of the card’s content.
+              </p>
+              <a href="#" class="btn btn-primary">Add to Cart</a>
+            </div>
+          </div>
+        </div>
+        <div class="col-4">
+          <div class="card w-100">
+            <img src="images/coffee5.jpg" class="card-img-top" alt="..." />
+            <div class="card-body">
+              <h5 class="card-title">Custom Roast Whole Beans - $19</h5>
+              <p class="card-text">
+                <hr>Some quick example text to build on the card title and make up
+                the bulk of the card’s content.
+              </p>
+              <a href="#" class="btn btn-primary">Add to Cart</a>
+            </div>
+          </div>
+        </div>
+        <div class="col-4">
+          <div class="card w-100">
+            <img src="images/coffee6.jpg" class="card-img-top" alt="..." />
+            <div class="card-body">
+              <h5 class="card-title">211 Cafe Whole Beans - $18</h5>
+              <p class="card-text">
+                <hr>Some quick example text to build on the card title and make up
+                the bulk of the card’s content.
+              </p>
+              <a href="#" class="btn btn-primary">Add to Cart</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Footer code -->
+     <div class="container"> 
+      <footer class="py-3 my-4"> 
+        <ul class="nav justify-content-center footer-nav pb-3 mb-3"> 
+          <li class="nav-item">
+            <a href="#" class="nav-link px-2">Home</a>
+          </li> 
+          <li class="nav-item">
+            <a href="#" class="nav-link px-2">Features</a>
+          </li> 
+          <li class="nav-item">
+            <a href="#" class="nav-link px-2">Pricing</a>
+          </li> 
+          <li class="nav-item">
+            <a href="#" class="nav-link px-2">FAQs</a>
+          </li> 
+          <li class="nav-item">
+            <a href="#" class="nav-link px-2">About</a>
+          </li> 
+        </ul> 
+        <p class="text-center footer-text">© 2025 Company, Inc</p> </footer> 
+      </div>
+  </body>
+</html>

@@ -1,0 +1,84 @@
+.jumbotron {
+  color: red;
+  background-color: lightgray;
+}
+.jumbo-background {
+  height: 600px;
+  background-image: url(shopping_1800x900.jpg);
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  margin: 0;
+}
+.my-0 {
+  height: 50vh;
+  background-image: url(images/shopping_1800x900.jpg);
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+nav {
+  background-color: #6f4e37;
+}
+.nav-item {
+  border-right: 1px solid rgb(134, 134, 134);
+  font-size: 18px;
+}
+.nav-link {
+  color: #ba9d8a;
+}
+.nav-item:last-child {
+  border-right: none;
+}
+.nav-item:hover {
+  /* font-weight: bold; */
+  background-color: #442f22;
+}
+.nav-item:hover .nav-link {
+  color: #ba9d8a;
+}
+.card {
+  justify-content: center;
+  background-color: #6f4e37;
+  margin-left: auto;
+  margin-right: auto;
+  margin-bottom: 1vh;
+  color: #ba9d8a;
+}
+.card-img-top {
+  margin-left: auto;
+  margin-right: auto;
+  /* max-height: 700px;
+  max-width: 640px;
+  min-height: 500px;
+  min-width: 640px; */
+}
+body {
+  background-color: #442f22;
+}
+h1 {
+  color: #ba9d8a;
+  text-align: center;
+  font-size: 50px;
+  font-style: italic;
+  border-bottom: 1px solid #ba9d8a;
+  margin-bottom: 1vh;
+  padding: 10px;
+}
+.footer-text {
+  color: #ba9d8a;
+}
+.footer-nav {
+  border-bottom: 1px solid #ba9d8a;
+}
+.card-container {
+  width: 80vw;
+}
+@media (max-width: 399.98px) {
+  .col-4 {
+    width: 100%;
+    /* Or use flexbox properties to force stacking if needed */
+    flex: 0 0 100%;
+    max-width: 100%;
+  }
+}
